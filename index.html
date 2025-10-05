@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Hassan University</div>
+
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Programs</a></li>
+            <li><a href="#courses">Teachers</a></li>
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#signup" class="sign-up">Sign Up</a></li>
+        </ul>
+
+          <span class="menu-icon" onclick="document.querySelector('.navbar').classList.toggle('active')">
+            <i class="fa fa-bars"></i>
+        </span>
+    </nav>
+
+    <div class="home" id="home">
+        <h1>Good Education to Build A Better Future</h1>
+        <p>we offer a quality education that provides not only lessons but also real experience in every field.</p>
+        <p>Embrace the future with our quality education where lesons come to life through immersve</p>
+        <button class="tour" id="#programs">Take a Tour</button>
+    </div>
+
+
+
+
+
+    <script>
+        document.querySelectorAll('.navbar a').forEach(link => {
+        link.addEventListener('click', function () {
+            document.querySelector('.navbar').classList.remove('active');
+        });
+    });
+
+    </script>
+</body>
+</html>

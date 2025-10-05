@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    padding: 7px 50px;
+    position: fixed;
+    width: 100%;
+    top: 10px;
+    left: 0;
+    z-index: 1000;
+    cursor: pointer;
+
+    
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    
+}
+
+.navbar {
+    display: flex;
+    font-size: small;
+    align-items: center;
+    list-style: none;
+    padding: 7px 50px;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 400px;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+
+.navbar li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.navbar .sign-up {
+    background-color: red;
+    border-radius: 25px;
+    padding: 3px 10px;
+    font-weight: bold;
+    gap: 5px;
+    text-align: center;
+}
+
+nav .menu-icon {
+    display: none;
+    font-size: 24px;
+    color: var(--secondary-color);
+    cursor: pointer;
+}
+
+
+.home {
+    background-image: url(george-pagan-iii-3u2bWeITeCM-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    h1 {
+        color: #fff;
+        margin-bottom: 30px;
+    }
+    p {
+        color: aliceblue;
+        font-size: smaller;
+
+    }
+}
+.home .tour {
+    margin-top: 20px;
+    background-color: red;
+    border-radius: 20px 0;
+    padding: 10px 20px;
+    color: #fff;
+    cursor: pointer;
+    
+
+    &:hover {
+        box-shadow: 0 20px 60px rgba(248, 247, 247, 0.936);
+        background-color:  rgba(255, 255, 255, 0.2);
+        transition: background-color 0.5s;
+    }
+    }
+
+
+
+.home::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+
+.home>* {
+    position: relative;
+    z-index: 2;
+}
+
+
+@media (max-width: 818px) {
+    nav .navbar {
+         display: none;
+        flex-direction: column;
+         background-color: rgba(255, 255, 255, 0.2);
+        position: absolute;
+        top: 60px;
+        right: 60px;
+        width: 170px;
+        gap: 20px;
+        height: 180px;
+        padding: 20px;
+        border-radius: 8px;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    nav .navbar.active {
+        display: flex;
+    }
+
+    nav .menu-icon {
+        display: block;
+        background-color: seashell;
+        color: black;
+
+
+    }
+}
